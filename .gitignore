@@ -1,0 +1,5 @@
+# Obsidian 本地配置与第三方插件（勿提交）
+.obsidian/
+
+# OS
+.DS_Store
